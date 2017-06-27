@@ -1,3 +1,3 @@
 Welcome to the roughdraft wiki!
 
-![](./parts.png)
+![](wiki/parts.png)
